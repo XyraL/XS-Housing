@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.1.3] — 2026-12-07
+
+- Police alerts work even if your dispatch starts later
+
+Replace everything except your config.lua. No SQL to run.
+
 ## [1.1.2] — 2026-11-20
 
 - Business accounts now work if your bank starts later
